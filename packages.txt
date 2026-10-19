@@ -1,0 +1,14 @@
+# Packages disabled with `pm disable-user --user 0` (never uninstalled).
+# Single source of truth: apply.sh, recheck.sh and rollback.sh all read this file.
+# Format: <package>  # <reason> | <evidence from testing>
+com.hisense.evservice                        # ACR viewing tracker + promotions (ACRProvider, ConsentActivity, PromotionActivity) | no dependents broke
+com.hisense.tv.smartsense                    # telemetry hub: LogReportManagerService, Firebase log reports, dynamic-domain provider | OTA still works via hardcoded fallback (A/B tested)
+com.vt.tv.smartsense.ui                      # UI half of smartsense, useless without it | clean
+com.google.android.feedback                  # uploads bug reports incl. system logs (READ_LOGS) | clean
+com.google.android.apps.nbu.smartconnect.tv  # mobile-data saver / VPN for metered networks | clean
+net.vidaatv.android.tv                       # VIDAA ad-supported free channels; owns a remote button (GLOBAL_BUTTON) | clean, that button is now dead
+com.google.android.apps.tv.dreamx            # ambient screensaver with promoted content | clean; screensaver repointed to dreams.basic
+com.hisense.storemode                        # retail demo mode | clean
+com.hisense.alexa                            # Alexa integration (owner confirmed unused) | clean
+com.google.android.play.games                # Play Games | clean
+com.google.android.youtube.tvmusic           # YouTube Music (owner confirmed unused) | clean

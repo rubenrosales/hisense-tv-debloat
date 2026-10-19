@@ -1,0 +1,43 @@
+2026-10-19 10:30:09 DISABLE com.google.android.play.games | undo: pm enable com.google.android.play.games | Package com.google.android.play.games new state: disabled-user
+2026-10-19 10:30:40 DISABLE com.hisense.storemode | undo: pm enable com.hisense.storemode | Package com.hisense.storemode new state: disabled-user
+2026-10-19 10:30:40 DISABLE com.hisense.hibrowser | undo: pm enable com.hisense.hibrowser | Package com.hisense.hibrowser new state: disabled-user
+2026-10-19 10:30:41 DISABLE com.hisense.alexa | undo: pm enable com.hisense.alexa | Package com.hisense.alexa new state: disabled-user
+2026-10-19 10:30:41 DISABLE com.google.android.youtube.tvmusic | undo: pm enable com.google.android.youtube.tvmusic | Package com.google.android.youtube.tvmusic new state: disabled-user
+2026-10-19 10:31:25 DISABLE com.hisense.evservice | undo: pm enable com.hisense.evservice | Package com.hisense.evservice new state: disabled-user
+2026-10-19 10:33:16 DISABLE com.vt.tv.aiot | undo: pm enable com.vt.tv.aiot | Package com.vt.tv.aiot new state: disabled-user
+2026-10-19 10:33:16 DISABLE com.vt.roomcalibration | undo: pm enable com.vt.roomcalibration | Package com.vt.roomcalibration new state: disabled-user
+2026-10-19 10:33:16 DISABLE com.google.android.apps.nbu.smartconnect.tv | undo: pm enable com.google.android.apps.nbu.smartconnect.tv | Package com.google.android.apps.nbu.smartconnect.tv new state: disabled-user
+2026-10-19 10:33:17 DISABLE com.google.android.feedback | undo: pm enable com.google.android.feedback | Package com.google.android.feedback new state: disabled-user
+2026-10-19 10:33:17 DISABLE net.vidaatv.android.tv | undo: pm enable net.vidaatv.android.tv | Package net.vidaatv.android.tv new state: disabled-user
+2026-10-19 10:34:03 DISABLE com.hisense.tv.smartsense | undo: pm enable com.hisense.tv.smartsense | Package com.hisense.tv.smartsense new state: disabled-user
+2026-10-19 10:34:54 DISABLE com.vt.tv.smartsense.ui | undo: pm enable com.vt.tv.smartsense.ui | Package com.vt.tv.smartsense.ui new state: disabled-user
+2026-10-19 10:34:55 DISABLE com.google.android.apps.tv.dreamx | undo: pm enable com.google.android.apps.tv.dreamx | Package com.google.android.apps.tv.dreamx new state: disabled-user
+2026-10-19 10:35:25 SETTING secure screensaver_components=com.android.dreams.basic/.Colors | undo: settings put secure screensaver_components com.google.android.apps.tv.dreamx/.service.Backdrop
+2026-10-19 10:39:36 ENABLE com.google.android.apps.nbu.smartconnect.tv | Package com.google.android.apps.nbu.smartconnect.tv new state: enabled
+2026-10-19 10:39:36 ENABLE com.google.android.apps.tv.dreamx | Package com.google.android.apps.tv.dreamx new state: enabled
+2026-10-19 10:39:36 ENABLE com.google.android.feedback | Package com.google.android.feedback new state: enabled
+2026-10-19 10:39:36 ENABLE com.google.android.play.games | Package com.google.android.play.games new state: enabled
+2026-10-19 10:39:36 ENABLE com.google.android.youtube.tvmusic | Package com.google.android.youtube.tvmusic new state: enabled
+2026-10-19 10:39:36 ENABLE com.hisense.alexa | Package com.hisense.alexa new state: enabled
+2026-10-19 10:39:36 ENABLE com.hisense.evservice | Package com.hisense.evservice new state: enabled
+2026-10-19 10:39:36 ENABLE com.hisense.hibrowser | Package com.hisense.hibrowser new state: enabled
+2026-10-19 10:39:36 ENABLE com.hisense.storemode | Package com.hisense.storemode new state: enabled
+2026-10-19 10:39:37 ENABLE com.hisense.tv.smartsense | Package com.hisense.tv.smartsense new state: enabled
+2026-10-19 10:39:37 ENABLE com.vt.roomcalibration | Package com.vt.roomcalibration new state: enabled
+2026-10-19 10:39:37 ENABLE com.vt.tv.aiot | Package com.vt.tv.aiot new state: enabled
+2026-10-19 10:39:37 ENABLE com.vt.tv.smartsense.ui | Package com.vt.tv.smartsense.ui new state: enabled
+2026-10-19 10:39:37 ENABLE net.vidaatv.android.tv | Package net.vidaatv.android.tv new state: enabled
+=== FINAL APPLY 2026-10-19 10:51:02
+2026-10-19 10:51:03 DISABLE com.hisense.evservice | undo: pm enable com.hisense.evservice | Package com.hisense.evservice new state: disabled-user
+2026-10-19 10:51:03 DISABLE com.hisense.tv.smartsense | undo: pm enable com.hisense.tv.smartsense | Package com.hisense.tv.smartsense new state: disabled-user
+2026-10-19 10:51:03 DISABLE com.vt.tv.smartsense.ui | undo: pm enable com.vt.tv.smartsense.ui | Package com.vt.tv.smartsense.ui new state: disabled-user
+2026-10-19 10:51:04 DISABLE com.google.android.feedback | undo: pm enable com.google.android.feedback | Package com.google.android.feedback new state: disabled-user
+2026-10-19 10:51:04 DISABLE com.google.android.apps.nbu.smartconnect.tv | undo: pm enable com.google.android.apps.nbu.smartconnect.tv | Package com.google.android.apps.nbu.smartconnect.tv new state: disabled-user
+2026-10-19 10:51:05 DISABLE net.vidaatv.android.tv | undo: pm enable net.vidaatv.android.tv | Package net.vidaatv.android.tv new state: disabled-user
+2026-10-19 10:51:05 DISABLE com.google.android.apps.tv.dreamx | undo: pm enable com.google.android.apps.tv.dreamx | Package com.google.android.apps.tv.dreamx new state: disabled-user
+2026-10-19 10:51:05 DISABLE com.hisense.storemode | undo: pm enable com.hisense.storemode | Package com.hisense.storemode new state: disabled-user
+2026-10-19 10:51:05 DISABLE com.hisense.alexa | undo: pm enable com.hisense.alexa | Package com.hisense.alexa new state: disabled-user
+2026-10-19 10:51:06 DISABLE com.google.android.play.games | undo: pm enable com.google.android.play.games | Package com.google.android.play.games new state: disabled-user
+2026-10-19 10:51:06 DISABLE com.google.android.youtube.tvmusic | undo: pm enable com.google.android.youtube.tvmusic | Package com.google.android.youtube.tvmusic new state: disabled-user
+2026-10-19 10:51:06 SETTING secure screensaver_components=com.android.dreams.basic/.Colors | undo: settings put secure screensaver_components com.google.android.apps.tv.dreamx/.service.Backdrop
+2026-10-19 11:10:04 REPRO TEST rollback.sh -> 0 disabled; apply.sh -> 11 disabled + screensaver; recheck.sh all ok; healthcheck --ui + ota-check run after

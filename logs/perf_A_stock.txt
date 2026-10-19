@@ -1,0 +1,18 @@
+=== A_stock  2026-10-19 10:39:58
+boot_to_completed: 28s
+loadavg: 28.75 13.24 5.04 1/2415 5675
+MemAvailable: 515 MB
+processes:      379
+  Total RAM: 1,965,388K (status normal)
+  Free RAM:   585,566K (  419,126K cached pss +    50,748K cached kernel +   115,692K free)
+  Used RAM: 1,531,843K (1,059,743K used pss +   472,100K kernel)
+settings cold start: 578 ms (runs: 855 395 578)
+youtube cold start:  1085 ms (runs: 1224 1085 684)
+home cold start:     810 ms
+--- OTA check
+0, 200
+1, https://ota-tv.intsmarthub.com/upgrade/check_version
+1, 200
+no match upgrade rule,please define rules first and make sure they are online
+new upgrade version not found from server
+set state from CHECKING to NOT_FOUND_NEW_VERSION
